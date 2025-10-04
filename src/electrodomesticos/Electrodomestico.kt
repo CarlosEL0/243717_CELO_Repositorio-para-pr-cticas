@@ -1,0 +1,4 @@
+package electrodomesticos
+
+class Electrodomestico {
+}
