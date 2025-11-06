@@ -5,7 +5,7 @@ plugins {
 }
 
 android {
-    namespace = "com.antonioselvas.cuartitosa_app"
+    namespace = "com.carlose.cuartitosaapp"
     compileSdk = 36
 
     defaultConfig {

@@ -1,11 +1,10 @@
-package com.antonioselvas.cuartitosa_app.presentation.views
+package com.carlose.cuartitosaapp.presentation.views
 
-import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.text.input.rememberTextFieldState
+import androidx.compose.foundation.layout.wrapContentSize
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material3.Button
@@ -16,7 +15,6 @@ import androidx.compose.material3.IconButton
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextField
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -25,18 +23,24 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.navigation.NavController
-import com.antonioselvas.cuartitosa_app.domain.models.Student
-import com.antonioselvas.cuartitosa_app.viewmodel.StudentViewModel
-
+import com.carlose.cuartitosaapp.domain.models.Student
+import com.carlose.cuartitosaapp.viewmodel.StudentViewModel
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun AddView(navControler: NavController, viewModel: StudentViewModel){
+fun EditView(navControler: NavController, viewModel: StudentViewModel, id: Int?){
     Scaffold(
         topBar = {
             CenterAlignedTopAppBar(
                 title = {
-                    Text("Agregar estudiante")
+                    Column(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .wrapContentSize(Alignment.Center)
+                    ) {
+                        Text("Editar al estudiante")
+                        Text("")
+                    }
                 },
                 navigationIcon = {
                     IconButton(
@@ -49,13 +53,13 @@ fun AddView(navControler: NavController, viewModel: StudentViewModel){
         }
     ) {
 
-        ContentAdd(it,viewModel)
+        ContentEdit(it,viewModel)
     }
 }
 
 
 @Composable
-fun ContentAdd(paddingValues: PaddingValues, viewModel: StudentViewModel){
+fun ContentEdit(paddingValues: PaddingValues, viewModel: StudentViewModel){
     var name by remember { mutableStateOf("") }
     var description by remember { mutableStateOf("") }
     var imgURL by remember { mutableStateOf("") }
@@ -66,6 +70,9 @@ fun ContentAdd(paddingValues: PaddingValues, viewModel: StudentViewModel){
             .padding(paddingValues)
             .fillMaxWidth()
     ) {
+        Text(
+            "Agregar a un estudiante"
+        )
         OutlinedTextField(
             value = name,
             onValueChange = {

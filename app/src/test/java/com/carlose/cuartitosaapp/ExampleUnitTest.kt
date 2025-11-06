@@ -1,4 +1,4 @@
-package com.antonioselvas.cuartitosa_app
+package com.carlose.cuartitosaapp
 
 import org.junit.Test
 

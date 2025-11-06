@@ -1,7 +1,7 @@
-package com.antonioselvas.cuartitosa_app.presentation.navegation
+package com.carlose.cuartitosaapp.presentation.navegation
 
-import com.antonioselvas.cuartitosa_app.presentation.views.AddView
-import com.antonioselvas.cuartitosa_app.presentation.views.HomeView
+import com.carlose.cuartitosaapp.presentation.views.AddView
+import com.carlose.cuartitosaapp.presentation.views.HomeView
 
 
 import androidx.compose.runtime.Composable
@@ -10,9 +10,9 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
-import com.antonioselvas.cuartitosa_app.presentation.views.DetailView
-import com.antonioselvas.cuartitosa_app.presentation.views.EditView
-import com.antonioselvas.cuartitosa_app.viewmodel.StudentViewModel
+import com.carlose.cuartitosaapp.presentation.views.DetailView
+import com.carlose.cuartitosaapp.presentation.views.EditView
+import com.carlose.cuartitosaapp.viewmodel.StudentViewModel
 
 
 @Composable

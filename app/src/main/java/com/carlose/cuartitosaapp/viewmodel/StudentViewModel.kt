@@ -1,9 +1,9 @@
-package com.antonioselvas.cuartitosa_app.viewmodel
+package com.carlose.cuartitosaapp.viewmodel
 
 import androidx.collection.MutableObjectList
 import androidx.collection.mutableObjectListOf
 import androidx.lifecycle.ViewModel
-import com.antonioselvas.cuartitosa_app.domain.models.Student
+import com.carlose.cuartitosaapp.domain.models.Student
 
 class StudentViewModel: ViewModel() {
 

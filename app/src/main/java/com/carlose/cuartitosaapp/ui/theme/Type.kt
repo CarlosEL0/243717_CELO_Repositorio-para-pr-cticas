@@ -1,4 +1,4 @@
-package com.antonioselvas.cuartitosa_app.ui.theme
+package com.carlose.cuartitosaapp.ui.theme
 
 import androidx.compose.material3.Typography
 import androidx.compose.ui.text.TextStyle

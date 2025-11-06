@@ -1,4 +1,4 @@
-package com.antonioselvas.cuartitosa_app.domain.models
+package com.carlose.cuartitosaapp.domain.models
 
 data class Student(
     val id: Int,

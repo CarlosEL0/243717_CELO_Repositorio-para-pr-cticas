@@ -1,10 +1,9 @@
-package com.antonioselvas.cuartitosa_app.presentation.views
+package com.carlose.cuartitosaapp.presentation.views
 
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.wrapContentSize
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material3.Button
@@ -23,24 +22,18 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.navigation.NavController
-import com.antonioselvas.cuartitosa_app.domain.models.Student
-import com.antonioselvas.cuartitosa_app.viewmodel.StudentViewModel
+import com.carlose.cuartitosaapp.domain.models.Student
+import com.carlose.cuartitosaapp.viewmodel.StudentViewModel
+
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun EditView(navControler: NavController, viewModel: StudentViewModel, id: Int?){
+fun AddView(navControler: NavController, viewModel: StudentViewModel){
     Scaffold(
         topBar = {
             CenterAlignedTopAppBar(
                 title = {
-                    Column(
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .wrapContentSize(Alignment.Center)
-                    ) {
-                        Text("Editar al estudiante")
-                        Text("")
-                    }
+                    Text("Agregar estudiante")
                 },
                 navigationIcon = {
                     IconButton(
@@ -53,13 +46,13 @@ fun EditView(navControler: NavController, viewModel: StudentViewModel, id: Int?)
         }
     ) {
 
-        ContentEdit(it,viewModel)
+        ContentAdd(it,viewModel)
     }
 }
 
 
 @Composable
-fun ContentEdit(paddingValues: PaddingValues, viewModel: StudentViewModel){
+fun ContentAdd(paddingValues: PaddingValues, viewModel: StudentViewModel){
     var name by remember { mutableStateOf("") }
     var description by remember { mutableStateOf("") }
     var imgURL by remember { mutableStateOf("") }
@@ -70,9 +63,6 @@ fun ContentEdit(paddingValues: PaddingValues, viewModel: StudentViewModel){
             .padding(paddingValues)
             .fillMaxWidth()
     ) {
-        Text(
-            "Agregar a un estudiante"
-        )
         OutlinedTextField(
             value = name,
             onValueChange = {
