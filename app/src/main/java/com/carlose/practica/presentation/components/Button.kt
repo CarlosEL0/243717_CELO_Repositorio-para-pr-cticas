@@ -1,6 +1,5 @@
-package com.nadiaguerra.practica.presentation.components
+package com.carlose.practica.presentation.components
 
-import android.R.attr.onClick
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.Add

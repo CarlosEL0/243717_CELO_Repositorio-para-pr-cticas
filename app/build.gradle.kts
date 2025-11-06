@@ -5,7 +5,7 @@ plugins {
 }
 
 android {
-    namespace = "com.nadiaguerra.practica"
+    namespace = "com.carlose.practica"
     compileSdk = 36
 
     defaultConfig {

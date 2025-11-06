@@ -1,11 +1,11 @@
-package com.nadiaguerra.practica.presentation.NavManager
+package com.carlose.practica.presentation.NavManager
 
 import androidx.compose.runtime.Composable
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
-import com.nadiaguerra.practica.presentation.views.DetailsView
-import com.nadiaguerra.practica.presentation.views.HomeView
+import com.carlose.practica.presentation.views.DetailsView
+import com.carlose.practica.presentation.views.HomeView
 
 /***
  * Project: CuartoA2

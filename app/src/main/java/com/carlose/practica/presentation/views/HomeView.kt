@@ -1,4 +1,4 @@
-package com.nadiaguerra.practica.presentation.views
+package com.carlose.practica.presentation.views
 
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
@@ -10,10 +10,10 @@ import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.navigation.NavController
-import com.nadiaguerra.practica.presentation.components.CustomFloatingActionButton
-import com.nadiaguerra.practica.presentation.components.CustomIconButton
-import com.nadiaguerra.practica.presentation.components.CustomOutlineButton
-import com.nadiaguerra.practica.presentation.components.NormalButton
+import com.carlose.practica.presentation.components.CustomFloatingActionButton
+import com.carlose.practica.presentation.components.CustomIconButton
+import com.carlose.practica.presentation.components.CustomOutlineButton
+import com.carlose.practica.presentation.components.NormalButton
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
