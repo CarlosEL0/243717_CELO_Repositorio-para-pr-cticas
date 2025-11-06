@@ -1,13 +1,13 @@
-package com.nadiaguerra.coroutinesappa.presentation.navigation
+package com.carlose.coroutinesappa.presentation.navigation
 
 import androidx.compose.runtime.Composable
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
-import com.nadiaguerra.coroutinesappa.presentation.viewmodels.CoroutineViewModel
-import com.nadiaguerra.coroutinesappa.presentation.views.CoroutineView
-import com.nadiaguerra.coroutinesappa.presentation.views.DashboardView
+import com.carlose.coroutinesappa.presentation.viewmodels.CoroutineViewModel
+import com.carlose.coroutinesappa.presentation.views.CoroutineView
+import com.carlose.coroutinesappa.presentation.views.DashboardView
 
 @Composable
 fun NavManager(){

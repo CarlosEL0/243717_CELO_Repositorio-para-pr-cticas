@@ -1,4 +1,4 @@
-package com.nadiaguerra.coroutinesappa.presentation.views
+package com.carlose.coroutinesappa.presentation.views
 
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize

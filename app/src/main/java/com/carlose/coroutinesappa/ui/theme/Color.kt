@@ -1,4 +1,4 @@
-package com.nadiaguerra.coroutinesappa.ui.theme
+package com.carlose.coroutinesappa.ui.theme
 
 import androidx.compose.ui.graphics.Color
 

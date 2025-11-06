@@ -1,4 +1,4 @@
-package com.nadiaguerra.coroutinesappa.ui.theme
+package com.carlose.coroutinesappa.ui.theme
 
 import androidx.compose.material3.Typography
 import androidx.compose.ui.text.TextStyle

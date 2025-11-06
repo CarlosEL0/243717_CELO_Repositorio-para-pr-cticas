@@ -5,7 +5,7 @@ plugins {
 }
 
 android {
-    namespace = "com.nadiaguerra.coroutinesappa"
+    namespace = "com.carlose.coroutinesappa"
     compileSdk = 36
 
     defaultConfig {
