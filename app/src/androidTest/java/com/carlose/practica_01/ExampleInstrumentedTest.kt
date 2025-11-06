@@ -1,4 +1,4 @@
-package com.example.practica_01
+package com.carlose.practica_01
 
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.ext.junit.runners.AndroidJUnit4

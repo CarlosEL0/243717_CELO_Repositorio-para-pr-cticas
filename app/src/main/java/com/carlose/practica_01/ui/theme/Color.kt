@@ -1,4 +1,4 @@
-package com.example.practica_01.ui.theme
+package com.carlose.practica_01.ui.theme
 
 import androidx.compose.ui.graphics.Color
 

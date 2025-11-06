@@ -1,17 +1,13 @@
-package com.example.presentation.navigation
+package com.carlose.presentation.navigation
 
-import androidx.compose.foundation.layout.Row
-import androidx.compose.material3.Button
-import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
-import androidx.navigation.NavController
 import androidx.navigation.NavType
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
-import com.example.presentation.views.DetailsView
-import com.example.presentation.views.HomeView
+import com.carlose.presentation.views.DetailsView
+import com.carlose.presentation.views.HomeView
 
 @Composable
 fun NavManager(){

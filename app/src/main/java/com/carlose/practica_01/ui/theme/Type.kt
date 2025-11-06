@@ -1,4 +1,4 @@
-package com.example.practica_01.ui.theme
+package com.carlose.practica_01.ui.theme
 
 import androidx.compose.material3.Typography
 import androidx.compose.ui.text.TextStyle
